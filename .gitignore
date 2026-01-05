@@ -1,0 +1,13 @@
+# Angular frontend
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.env
+
+# Spring Boot backend
+/backend/target/
+/backend/*.log
+/backend/*.jar
+
+# IDE files
+/.idea/
+/.vscode/
